@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: expense_user
+          POSTGRES_PASSWORD: expense_pass
+          POSTGRES_DB: expense_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U expense_user"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    env:
+      TEST_DATABASE_URL: postgresql+psycopg2://expense_user:expense_pass@localhost:5432/expense_test
+      SECRET_KEY: ci-only-secret-key
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check migrations apply on an empty database
+        env:
+          DATABASE_URL: postgresql+psycopg2://expense_user:expense_pass@localhost:5432/expense_test
+        run: alembic upgrade head
+
+      - name: Run tests
+        run: pytest --cov=app --cov-report=term-missing
