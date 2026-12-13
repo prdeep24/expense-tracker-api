@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-from app.routers import auth, categories, transactions
+from app.routers import auth, budgets, categories, notifications, transactions
 
 app = FastAPI(
     title="Expense Tracker API",
@@ -11,6 +11,8 @@ app = FastAPI(
 app.include_router(auth.router)
 app.include_router(categories.router)
 app.include_router(transactions.router)
+app.include_router(budgets.router)
+app.include_router(notifications.router)
 
 
 @app.get("/health")
