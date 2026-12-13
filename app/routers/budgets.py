@@ -64,7 +64,7 @@ def create_budget(
         raise HTTPException(status.HTTP_404_NOT_FOUND, "Category not found")
     if category.type != CategoryType.expense:
         raise HTTPException(
-            status.HTTP_422_UNPROCESSABLE_ENTITY,
+            status.HTTP_422_UNPROCESSABLE_CONTENT,
             "Budgets can only be set on expense categories",
         )
 

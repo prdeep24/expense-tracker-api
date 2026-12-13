@@ -152,7 +152,7 @@ def update_transaction(
 
     if "category_id" in changes:
         if changes["category_id"] is None:
-            raise HTTPException(status.HTTP_422_UNPROCESSABLE_ENTITY, "category_id cannot be null")
+            raise HTTPException(status.HTTP_422_UNPROCESSABLE_CONTENT, "category_id cannot be null")
         _own_category(db, user, changes["category_id"])
 
     for field, value in changes.items():
