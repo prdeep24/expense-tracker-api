@@ -143,3 +143,9 @@ The app runs in Docker (FastAPI and PostgreSQL via `docker-compose.prod.yml`) on
 ## Detailed write-up
 
 Architecture notes, schema and API reference: https://projects.pardeep.org
+
+## License
+
+Copyright (c) 2026 Pardeep Kumar. All rights reserved.
+
+You are welcome to read and learn from this code. If you want to use, modify or distribute it, please ask first and get written permission. See [LICENSE](LICENSE) and the full policy at https://projects.pardeep.org/license. To request permission, write to hello@pardeep.org.

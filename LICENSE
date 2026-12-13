@@ -1,0 +1,82 @@
+Expense Tracker API
+Copyright (c) 2026 Pardeep Kumar. All Rights Reserved.
+
+This repository is part of PK.projects (https://projects.pardeep.org).
+
+PERMISSION POLICY
+
+You are welcome to read, study and learn from this code. I want people to use
+my work, but all use of the original materials in this repository requires
+prior notification and explicit written permission from me.
+
+Using, copying, modifying, reproducing, distributing, publishing,
+incorporating into another project, or commercializing any original material
+in this repository without prior written permission is not authorized.
+
+Permission is available on request, but it is not automatic. It may be granted
+for personal, educational, research, professional or commercial use, subject
+to my written approval and any conditions I attach to it.
+
+1. MANDATORY PRIOR PERMISSION
+
+   Before using any material from this repository, you must:
+   - identify the material you want to use;
+   - tell me how you intend to use it, and whether the use is personal,
+     educational, professional or commercial;
+   - obtain my explicit written permission;
+   - follow any conditions attached to that permission.
+
+   Permission must be received before the intended use begins. Viewing,
+   downloading or finding this repository publicly is not permission to use it.
+
+2. PUBLIC REPOSITORY
+
+   This repository is public so that it can be read and reviewed. Being public
+   does not grant any right to reuse its contents. Anything GitHub's Terms of
+   Service allow for public repositories, such as viewing and forking on the
+   GitHub platform, remains allowed under those terms, but it does not give you
+   any right to use, modify or distribute the code outside that.
+
+3. UNAUTHORIZED USE
+
+   Use outside the permissions I have granted in writing may be copyright
+   infringement or another violation of intellectual property law. I reserve
+   the right to send removal requests and takedown notices to hosting
+   providers and platforms, and to take legal action to protect my work.
+
+4. ATTRIBUTION
+
+   Where permission is granted, credit is required unless we agree otherwise
+   in writing. Recommended attribution:
+
+       Original Work by Pardeep Kumar
+       https://projects.pardeep.org
+
+   Attribution does not replace the need to obtain permission first.
+
+5. THIRD-PARTY MATERIALS
+
+   Names, trademarks and software such as Python, FastAPI, SQLAlchemy,
+   PostgreSQL, Docker and GitHub belong to their respective owners. The
+   libraries this project depends on keep their own licenses. This license
+   does not change those licenses and does not give you rights to anything I
+   do not own.
+
+6. HOW TO REQUEST PERMISSION
+
+   Write to: Pardeep Kumar, hello@pardeep.org
+
+   Please include your name or organization, what you want to use, your
+   purpose, whether it is personal, educational or commercial, and where it
+   will be published or used. I will reply with approval, refusal, or
+   conditions.
+
+7. DISCLAIMER
+
+   THE MATERIALS ARE PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF
+   ANY KIND, TO THE EXTENT PERMITTED BY APPLICABLE LAW. YOU ARE RESPONSIBLE
+   FOR CHECKING ANY CODE BEFORE USING IT. TO THE EXTENT PERMITTED BY LAW, I
+   AM NOT LIABLE FOR DAMAGES ARISING FROM THE USE OF THESE MATERIALS.
+
+Full license and policy: https://projects.pardeep.org/license
+Last updated: December 13, 2026
